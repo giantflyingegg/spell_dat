@@ -1,0 +1,32 @@
+{
+  "model": "expanded_v2",
+  "train_samples": 93644,
+  "source_breakdown": {
+    "original": 66300,
+    "qmark_gold": 16350,
+    "nhm_gold": 86,
+    "annot_gap": 10908
+  },
+  "best_epoch": 37,
+  "best_val_cer": 0.4117,
+  "test_cer_untrimmed": 0.5457,
+  "test_cer_trimmed": 0.5355,
+  "trimming_config": {
+    "threshold": 0.4,
+    "padding": 12,
+    "smooth_kernel": 13
+  },
+  "error_breakdown": {
+    "substitutions": 5433,
+    "insertions": 2222,
+    "deletions": 9594,
+    "total_chars": 34053
+  },
+  "prev_gold_expanded_trimmed_cer": 0.5495,
+  "per_sample": {
+    "improved": 1791,
+    "degraded": 1313,
+    "unchanged": 1769,
+    "mean_delta": -0.014
+  }
+}
